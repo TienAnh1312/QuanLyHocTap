@@ -1,0 +1,58 @@
+﻿@model QuanLyHocTap.Models.Admin
+
+@{
+    ViewData["Title"] = "Chi Tiết Admin";
+}
+
+<div class="card">
+    <div class="card-header">
+        <h3 class="card-title">Chi Tiết Admin</h3>
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-2">Tên đăng nhập</dt>
+            <dd class="col-sm-10">@Model.UserName</dd>
+            <dt class="col-sm-2">Email</dt>
+            <dd class="col-sm-10">@Model.Email</dd>
+            <dt class="col-sm-2">Họ và tên</dt>
+            <dd class="col-sm-10">@Model.FullName</dd>
+            <dt class="col-sm-2">Avatar</dt>
+            <dd class="col-sm-10">
+                @if (!string.IsNullOrEmpty(Model.Avatar))
+                {
+                    <img src="@Model.Avatar" alt="Avatar" style="max-width: 100px;" />
+                }
+                else
+                {
+                    <span>Chưa có avatar</span>
+                }
+            </dd>
+            <dt class="col-sm-2">Trạng thái</dt>
+            <dd class="col-sm-10">@(Model.IsActive.HasValue ? (Model.IsActive.Value ? "Kích hoạt" : "Vô hiệu hóa") : "Chưa xác định")</dd>
+            <dt class="col-sm-2">Vai trò</dt>
+            <dd class="col-sm-10">
+                @if (Model.AdminRoleMappings.Any())
+                {
+                    <ul>
+                        @foreach (var role in Model.AdminRoleMappings)
+                        {
+                            <li>@role.AdminRole.RoleName (@role.AdminRole.Description)</li>
+                        }
+                    </ul>
+                }
+                else
+                {
+                    <span>Chưa có vai trò</span>
+                }
+            </dd>
+            <dt class="col-sm-2">Ngày tạo</dt>
+            <dd class="col-sm-10">@Model.CreatedAt?.ToString("dd/MM/yyyy HH:mm")</dd>
+            <dt class="col-sm-2">Ngày cập nhật</dt>
+            <dd class="col-sm-10">@(Model.UpdatedAt?.ToString("dd/MM/yyyy HH:mm") ?? "Chưa cập nhật")</dd>
+        </dl>
+        <div>
+            <a asp-action="Edit" asp-route-id="@Model.AdminId" class="btn btn-primary">Sửa</a>
+            <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,27 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace QuanLyHocTap.Models​;
+
+public partial class Assignment
+{
+    public int AssignmentId { get; set; }
+
+    public int ClassId { get; set; }
+
+    public string? Title { get; set; }
+
+    public string? Description { get; set; }
+
+    public DateTime? Deadline { get; set; }
+
+    public string? Status { get; set; }
+
+    public DateTime? CreatedAt { get; set; }
+
+    public DateTime? UpdatedAt { get; set; }
+
+    public virtual Class Class { get; set; } = null!;
+
+    public virtual ICollection<Submission> Submissions { get; set; } = new List<Submission>();
+}

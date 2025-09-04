@@ -1,0 +1,54 @@
+﻿@model List<QuanLyHocTap.Models.AdminRole>
+
+@{
+    ViewData["Title"] = "Danh Sách Vai Trò";
+}
+
+<div class="card">
+    <div class="card-header">
+        <h3 class="card-title">Danh Sách Vai Trò</h3>
+        <div class="card-tools">
+            <a asp-action="Create" class="btn btn-success">Thêm Vai Trò</a>
+        </div>
+    </div>
+    <div class="card-body">
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Tên Vai Trò</th>
+                    <th>Mô Tả</th>
+                    <th>Quyền</th>
+                    <th>Hành Động</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var role in Model)
+                {
+                    <tr>
+                        <td>@role.RoleName</td>
+                        <td>@role.Description</td>
+                        <td>
+                            @if (role.AdminRolePermissions.Any())
+                            {
+                                <ul>
+                                    @foreach (var permission in role.AdminRolePermissions)
+                                    {
+                                        <li>@permission.Permission.PermissionName</li>
+                                    }
+                                </ul>
+                            }
+                            else
+                            {
+                                <span>Chưa có quyền</span>
+                            }
+                        </td>
+                        <td>
+                            <a asp-action="Edit" asp-route-id="@role.AdminRoleId" class="btn btn-sm btn-primary">Sửa</a>
+                            <a asp-action="Delete" asp-route-id="@role.AdminRoleId" class="btn btn-sm btn-danger" onclick="return confirm('Bạn có chắc muốn xóa vai trò này?')">Xóa</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,596 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\controllers\\adminscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\controllers\\adminscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\controllers\\adminpermissionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\controllers\\adminpermissionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\controllers\\adminrolemappingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\controllers\\adminrolemappingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\controllers\\adminrolepermissionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\controllers\\adminrolepermissionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\controllers\\adminrolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\controllers\\adminrolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\models\u200B\\adminrolemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\models\u200B\\adminrolemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\models\u200B\\adminrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\models\u200B\\adminrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\models\u200B\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\models\u200B\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\models\\loginadmins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\models\\loginadmins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\admins\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\admins\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\admins\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\admins\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\admins\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\admins\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\admins\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\admins\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\adminroles\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\adminroles\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\adminroles\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\adminroles\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\adminroles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\adminroles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\shared\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\shared\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\shared\\_admins.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\shared\\_admins.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\wwwroot\\dist\\js\\pages\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\wwwroot\\dist\\js\\pages\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\areas\\admins\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\areas\\admins\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\models\u200B\\quanlyhoctapcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\models\u200B\\quanlyhoctapcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|e:\\buitienanh\\h\u1ECDc t\u1EADp\\buitienanh-th\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap\\quanlyhoctap.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5BE9FB75-329F-4517-AA9F-D58A0BD1674E}|QuanLyHocTap\\QuanLyHocTap.csproj|solutionrelative:quanlyhoctap\\quanlyhoctap.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 210,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Controllers\\UsersController.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T15:14:55.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminsController.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminsController.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminsController.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminsController.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminsController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwEAAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T09:01:03.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminRolesController.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminRolesController.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminRolesController.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminRolesController.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminRolesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T08:13:31.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminRolePermissionsController.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminRolePermissionsController.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminRolePermissionsController.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminRolePermissionsController.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminRolePermissionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T08:17:47.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminRoleMappingsController.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminRoleMappingsController.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminRoleMappingsController.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminRoleMappingsController.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminRoleMappingsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T08:14:56.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Controllers\\DashboardController.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T06:51:08.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Program.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Program.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T06:47:10.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminPermissionsController.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminPermissionsController.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminPermissionsController.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminPermissionsController.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Controllers\\AdminPermissionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T08:14:16.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Controllers\\BaseController.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T06:52:27.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Controllers\\LoginController.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T05:49:00.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminRoleMapping.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Models\u200B\\AdminRoleMapping.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Models\u200B\\AdminRoleMapping.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Models\u200B\\AdminRoleMapping.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Models\u200B\\AdminRoleMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T06:27:57.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminRole.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Models\u200B\\AdminRole.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Models\u200B\\AdminRole.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Models\u200B\\AdminRole.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Models\u200B\\AdminRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T08:33:55.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Models\u200B\\Admin.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Models\u200B\\Admin.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Models\u200B\\Admin.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Models\u200B\\Admin.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAywB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T05:57:29.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginAdmins.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Models\\LoginAdmins.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Models\\LoginAdmins.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Models\\LoginAdmins.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Models\\LoginAdmins.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T05:48:35.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\Login\\Index.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAqwJgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T06:24:18.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Create.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Create.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Create.cshtml",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAiwGYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T09:07:50.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Index.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Index.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T09:08:20.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Details.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Details.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Details.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T09:09:05.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Edit.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Edit.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\Admins\\Edit.cshtml",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAiwHUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T09:08:08.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\AdminRoles\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\AdminRoles\\Edit.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\AdminRoles\\Edit.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\AdminRoles\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T08:48:12.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\AdminRoles\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\AdminRoles\\Create.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\AdminRoles\\Create.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\AdminRoles\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T08:42:27.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\AdminRoles\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\AdminRoles\\Index.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\AdminRoles\\Index.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\AdminRoles\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T08:41:58.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_SideBar.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\_SideBar.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\_SideBar.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\_SideBar.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\_SideBar.cshtml",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAiwIcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T06:45:38.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "dashboard.js",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\wwwroot\\dist\\js\\pages\\dashboard.js",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\wwwroot\\dist\\js\\pages\\dashboard.js",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\wwwroot\\dist\\js\\pages\\dashboard.js",
+              "RelativeToolTip": "QuanLyHocTap\\wwwroot\\dist\\js\\pages\\dashboard.js",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-31T07:16:00.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_Admins.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\_Admins.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\_Admins.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\_Admins.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\_Admins.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAiwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T06:45:42.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T07:03:30.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T07:03:28.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T06:27:16.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T07:02:08.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\appsettings.json",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\appsettings.json",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\appsettings.json",
+              "RelativeToolTip": "QuanLyHocTap\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-31T06:53:07.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Areas\\Admins\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Areas\\Admins\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "QuanLyHocTap\\Areas\\Admins\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T06:56:13.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\ScaffoldingReadMe.txt",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "QuanLyHocTap\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-08-31T05:47:58.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "QuanLyHocTapContext.cs",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Models\u200B\\QuanLyHocTapContext.cs",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\Models\u200B\\QuanLyHocTapContext.cs",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\Models\u200B\\QuanLyHocTapContext.cs",
+              "RelativeToolTip": "QuanLyHocTap\\Models\u200B\\QuanLyHocTapContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T05:54:33.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "QuanLyHocTap.csproj",
+              "DocumentMoniker": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap.csproj",
+              "RelativeDocumentMoniker": "QuanLyHocTap\\QuanLyHocTap.csproj",
+              "ToolTip": "E:\\BuiTienAnh\\H\u1ECDc t\u1EADp\\BuiTienAnh-TH\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap\\QuanLyHocTap.csproj",
+              "RelativeToolTip": "QuanLyHocTap\\QuanLyHocTap.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-31T05:47:04.317Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 190,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

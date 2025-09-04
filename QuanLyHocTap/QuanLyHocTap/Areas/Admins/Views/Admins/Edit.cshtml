@@ -1,0 +1,124 @@
+﻿@model QuanLyHocTap.Models.Admin
+
+@{
+    ViewData["Title"] = "Chỉnh Sửa Admin";
+    var roles = ViewBag.Roles as List<QuanLyHocTap.Models.AdminRole>;
+    var selectedRoles = ViewBag.SelectedRoles as List<int>;
+}
+
+<div class="card">
+    <div class="card-header">
+        <h3 class="card-title">Chỉnh Sửa Admin</h3>
+    </div>
+    <div class="card-body">
+        <form asp-action="Edit" method="post">
+            <input type="hidden" asp-for="AdminId" />
+            <div class="form-group">
+                <label asp-for="UserName">Tên đăng nhập</label>
+                <input asp-for="UserName" class="form-control" placeholder="Nhập tên đăng nhập" />
+                <span asp-validation-for="UserName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Email">Email</label>
+                <input asp-for="Email" class="form-control" placeholder="Nhập email" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="PasswordHash">Mật khẩu (để trống nếu không thay đổi)</label>
+                <input asp-for="PasswordHash" type="password" class="form-control" placeholder="Nhập mật khẩu mới (nếu có)" />
+                <span asp-validation-for="PasswordHash" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="FullName">Họ và tên</label>
+                <input asp-for="FullName" class="form-control" placeholder="Nhập họ và tên" />
+                <span asp-validation-for="FullName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Avatar">Avatar</label>
+                <input asp-for="Avatar" class="form-control" placeholder="Nhập URL avatar" />
+                <span asp-validation-for="Avatar" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="IsActive">Trạng thái</label>
+                <select asp-for="IsActive" class="form-control">
+                    <option value="true">Kích hoạt</option>
+                    <option value="false">Vô hiệu hóa</option>
+                </select>
+                <span asp-validation-for="IsActive" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label>Vai trò</label>
+                <div class="row">
+                    @if (roles != null)
+                    {
+                        foreach (var role in roles)
+                        {
+                            <div class="col-md-4">
+                                <div class="form-check">
+                                    <input type="checkbox" name="selectedRoles" value="@role.AdminRoleId" class="form-check-input" id="role_@role.AdminRoleId"
+                                    @(selectedRoles.Contains(role.AdminRoleId) ? "checked" : "") />
+                                    <label class="form-check-label" for="role_@role.AdminRoleId">@role.RoleName (@role.Description)</label>
+                                </div>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <p>Không có vai trò nào để hiển thị.</p>
+                    }
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary">Lưu</button>
+            <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            $("form").validate({
+                rules: {
+                    UserName: {
+                        required: true,
+                        maxlength: 50
+                    },
+                    Email: {
+                        required: true,
+                        email: true,
+                        maxlength: 100
+                    },
+                    PasswordHash: {
+                        minlength: 6
+                    },
+                    FullName: {
+                        maxlength: 100
+                    },
+                    Avatar: {
+                        url: true
+                    }
+                },
+                messages: {
+                    UserName: {
+                        required: "Vui lòng nhập tên đăng nhập.",
+                        maxlength: "Tên đăng nhập không được vượt quá 50 ký tự."
+                    },
+                    Email: {
+                        required: "Vui lòng nhập email.",
+                        email: "Email không hợp lệ.",
+                        maxlength: "Email không được vượt quá 100 ký tự."
+                    },
+                    PasswordHash: {
+                        minlength: "Mật khẩu phải có ít nhất 6 ký tự."
+                    },
+                    FullName: {
+                        maxlength: "Họ và tên không được vượt quá 100 ký tự."
+                    },
+                    Avatar: {
+                        url: "Vui lòng nhập URL hợp lệ cho avatar."
+                    }
+                }
+            });
+        });
+    </script>
+}

@@ -1,0 +1,181 @@
+﻿@using Microsoft.AspNetCore.Http;
+@inject Microsoft.AspNetCore.Http.IHttpContextAccessor HttpContextAccessor
+
+<style>
+    .main-sidebar .nav-link {
+        display: flex;
+        align-items: center;
+        padding: 10px 15px;
+    }
+
+    .main-sidebar .nav-icon {
+        width: 30px;
+        text-align: center;
+        margin-right: 10px;
+    }
+
+    .main-sidebar .nav-treeview .nav-link {
+        padding-left: 45px; /* Indent sub-items */
+    }
+
+    .main-sidebar .brand-link {
+        display: flex;
+        align-items: center;
+        padding: 10px 19px;
+    }
+
+    .main-sidebar .user-panel {
+        display: flex;
+        align-items: center;
+    }
+
+        .main-sidebar .user-panel .image {
+            margin-right: 10px;
+        }
+
+        .main-sidebar .user-panel .info {
+            flex-grow: 1;
+        }
+
+    .main-sidebar .nav-treeview {
+        background-color: #343a40;
+    }
+</style>
+
+<aside class="main-sidebar sidebar-dark-primary elevation-4 position-fixed">
+    <!-- Logo -->
+    <a href="/admins/dashboard" class="brand-link">
+        <img src="/dist/img/logo3.png" alt="Logo" width="45px">
+        <span class="brand-text font-weight-light ms-2">Quản trị hệ thống</span>
+    </a>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <!-- User Info -->
+        <div class="user-panel mt-2 d-flex align-items-center">
+            <div class="image">
+                <img src="/dist/img/pr2.jpg" class="img-circle elevation-2" alt="User Image" style="width:35px; background:white;">
+            </div>
+            <div class="info">
+                @if (HttpContextAccessor.HttpContext.Session.GetString("AdminLogin") != null)
+                {
+                    var email = HttpContextAccessor.HttpContext.Session.GetString("AdminLogin");
+                    var displayEmail = email.Length > 15 ? email.Substring(0, 15) + "..." : email;
+                    <a href="#" class="d-block text-wrap">@displayEmail</a>
+                    <a asp-action="Logout" asp-controller="Login" class="text-danger">Đăng xuất</a>
+                }
+            </div>
+        </div>
+
+        <!-- Menu -->
+        <nav class="mt-2">
+            <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu">
+
+                <!-- Dashboard -->
+                <li class="nav-item">
+                    <a href="/admins/dashboard" class="nav-link">
+                        <i class="nav-icon fa-solid fa-house"></i>
+                        <p>Trang chủ</p>
+                    </a>
+                </li>
+
+                <!-- Tài khoản -->
+                <li class="nav-item has-treeview">
+                    <a href="#" class="nav-link">
+                        <i class="nav-icon fa-solid fa-users"></i>
+                        <p>
+                            Quản lý Tài khoản
+                            <i class="right fas fa-angle-left"></i>
+                        </p>
+                    </a>
+                    <ul class="nav nav-treeview">
+                        <li class="nav-item">
+                            <a href="/admins/admins" class="nav-link">
+                                <i class="fa-solid fa-user-shield nav-icon"></i>
+                                <p>Quản trị viên</p>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/admins/teachers" class="nav-link">
+                                <i class="fa-solid fa-chalkboard-teacher nav-icon"></i>
+                                <p>Giáo viên</p>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/admins/students" class="nav-link">
+                                <i class="fa-solid fa-user-graduate nav-icon"></i>
+                                <p>Học sinh</p>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <!-- Quyền -->
+                <li class="nav-item has-treeview">
+                    <a href="#" class="nav-link">
+                        <i class="nav-icon fa-solid fa-users"></i>
+                        <p>
+                            Quản lý Vai Trò & Quyền
+                            <i class="right fas fa-angle-left"></i>
+                        </p>
+                    </a>
+                    <ul class="nav nav-treeview">
+                        <li class="nav-item">
+                            <a href="/admins/adminRoles" class="nav-link">
+                                <i class="fa-solid fa-user-shield nav-icon"></i>
+                                <p>Quản Lý Vai Trò</p>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/admins/adminPermissions" class="nav-link">
+                                <i class="fa-solid fa-chalkboard-teacher nav-icon"></i>
+                                <p>Quản Lý Quyền</p>
+                            </a>
+                        </li>
+                       
+                    </ul>
+                </li>
+
+                <!-- Lớp học -->
+                <li class="nav-item">
+                    <a href="/admins/classes" class="nav-link">
+                        <i class="nav-icon fa-solid fa-school"></i>
+                        <p>Quản lý Lớp Học</p>
+                    </a>
+                </li>
+
+                <!-- Bài tập -->
+                <li class="nav-item">
+                    <a href="/admins/assignments" class="nav-link">
+                        <i class="nav-icon fa-solid fa-book"></i>
+                        <p>Quản lý Bài Tập</p>
+                    </a>
+                </li>
+
+                <!-- Nội dung & thảo luận -->
+                <li class="nav-item">
+                    <a href="/admins/discussions" class="nav-link">
+                        <i class="nav-icon fa-solid fa-comments"></i>
+                        <p>Quản lý Nội dung & Thảo Luận</p>
+                    </a>
+                </li>
+
+                <!-- Thông báo -->
+                <li class="nav-item">
+                    <a href="/admins/notifications" class="nav-link">
+                        <i class="nav-icon fa-solid fa-bullhorn"></i>
+                        <p>Quản lý Thông Báo</p>
+                    </a>
+                </li>
+
+                <!-- Quản lý hệ thống -->
+                <li class="nav-item">
+                    <a href="/admins/notifications" class="nav-link">
+                        <i class="nav-icon fa-solid fa-bullhorn"></i>
+                        <p>Quản Lý Hệ Thống</p>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</aside>

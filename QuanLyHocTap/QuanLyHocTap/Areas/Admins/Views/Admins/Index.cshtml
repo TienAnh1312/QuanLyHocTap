@@ -1,0 +1,83 @@
+﻿@model List<QuanLyHocTap.Models.Admin>
+
+@{
+    ViewData["Title"] = "Danh Sách Admin";
+}
+
+<div class="card">
+    <div class="card-header">
+        <h3 class="card-title">Danh Sách Admin</h3>
+        <div class="card-tools">
+            <a asp-action="Create" class="btn btn-success">Thêm Admin</a>
+        </div>
+    </div>
+    <div class="card-body">
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Tên đăng nhập</th>
+                    <th>Email</th>
+                    <th>Họ và tên</th>
+                    <th>Trạng thái</th>
+                    <th>Vai trò</th>
+                    <th>Hành động</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var admin in Model)
+                {
+                    <tr>
+                        <td>@admin.UserName</td>
+                        <td>@admin.Email</td>
+                        <td>@admin.FullName</td>
+                        <td>@(admin.IsActive.HasValue ? (admin.IsActive.Value ? "Kích hoạt" : "Vô hiệu hóa") : "Chưa xác định")</td>
+                        <td>
+                            @if (admin.AdminRoleMappings.Any())
+                            {
+                                <ul>
+                                    @foreach (var role in admin.AdminRoleMappings)
+                                    {
+                                        <li>@role.AdminRole.RoleName</li>
+                                    }
+                                </ul>
+                            }
+                            else
+                            {
+                                <span>Chưa có vai trò</span>
+                            }
+                        </td>
+                        <td>
+                            <a asp-action="Edit" asp-route-id="@admin.AdminId" class="btn btn-sm btn-primary">Sửa</a>
+                            <form asp-action="Delete" asp-route-id="@admin.AdminId" method="post" style="display:inline;" class="delete-form">
+                                <button type="submit" class="btn btn-sm btn-danger">Xóa</button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            $(".delete-form").on("submit", function (e) {
+                e.preventDefault();
+                var form = $(this);
+                Swal.fire({
+                    title: "Bạn có chắc không?",
+                    text: "Bạn muốn xóa admin này?",
+                    icon: "warning",
+                    showCancelButton: true,
+                    confirmButtonText: "Xóa",
+                    cancelButtonText: "Hủy"
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        form.off("submit").submit();
+                    }
+                });
+            });
+        });
+    </script>
+}
